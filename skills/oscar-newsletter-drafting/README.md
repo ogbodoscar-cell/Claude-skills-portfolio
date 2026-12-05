@@ -20,5 +20,5 @@ Delivers a Markdown file with notes below a "delete before publishing" divider.
 
 ## Install
 
-- **claude.ai or Claude Desktop:** download `oscar-newsletter-drafting.zip` from the [latest release](https://github.com/ogbodoscar-cell/claude-skills-portfolio/releases/latest), then go to Settings, Capabilities, Skills and upload it.
+- **claude.ai or Claude Desktop:** download [`oscar-newsletter-drafting.zip`](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/oscar-newsletter-drafting.zip), then go to Settings, Capabilities, Skills and upload it.
 - **Claude Code:** copy this folder into `~/.claude/skills/`, or install the bundle from the marketplace as described in the [main README](../../README.md#install-and-test).

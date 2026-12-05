@@ -20,5 +20,5 @@ Ask Claude: "Draft a letter of engagement for this transaction", "prepare a lega
 
 ## Install
 
-- **claude.ai or Claude Desktop:** download `dealhq-legal-drafting.zip` from the [latest release](https://github.com/ogbodoscar-cell/claude-skills-portfolio/releases/latest), then go to Settings, Capabilities, Skills and upload it.
+- **claude.ai or Claude Desktop:** download [`dealhq-legal-drafting.zip`](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/dealhq-legal-drafting.zip), then go to Settings, Capabilities, Skills and upload it.
 - **Claude Code:** copy this folder into `~/.claude/skills/`, or install the bundle from the marketplace as described in the [main README](../../README.md#install-and-test).

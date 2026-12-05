@@ -20,5 +20,5 @@ Needs the kaz-documentary plugin from this repository for rendering.
 
 ## Install
 
-- **claude.ai or Claude Desktop:** download `walkthrough-video.zip` from the [latest release](https://github.com/ogbodoscar-cell/claude-skills-portfolio/releases/latest), then go to Settings, Capabilities, Skills and upload it.
+- **claude.ai or Claude Desktop:** download [`walkthrough-video.zip`](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/walkthrough-video.zip), then go to Settings, Capabilities, Skills and upload it.
 - **Claude Code:** copy this folder into `~/.claude/skills/`, or install the bundle from the marketplace as described in the [main README](../../README.md#install-and-test).

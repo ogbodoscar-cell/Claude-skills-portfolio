@@ -151,11 +151,30 @@ Then install what you want:
 
 ### claude.ai or Claude Desktop: one skill at a time
 
-1. Download the skill's zip from the [latest release](https://github.com/ogbodoscar-cell/claude-skills-portfolio/releases/latest), for example `legal-due-diligence.zip`.
+1. Download the skill's zip from the [downloads table](#downloads) below, for example `legal-due-diligence.zip`.
 2. In Claude, open Settings, find Skills (under Capabilities), and upload the zip.
 3. Start a chat and ask for the task, for example "Run legal due diligence on this share acquisition".
 
-Zips of the five plugins are in the release too.
+Zips of the five plugins are in the same table.
+
+### Downloads
+
+| File | Type |
+|---|---|
+| [legal-due-diligence.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/legal-due-diligence.zip) | Skill |
+| [risk-analysis-skill.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/risk-analysis-skill.zip) | Skill |
+| [dealhq-legal-drafting.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/dealhq-legal-drafting.zip) | Skill |
+| [oscar-brand-voice.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/oscar-brand-voice.zip) | Skill |
+| [oscar-newsletter-drafting.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/oscar-newsletter-drafting.zip) | Skill |
+| [lexamor-carousel.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/lexamor-carousel.zip) | Skill |
+| [product-teardown.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/product-teardown.zip) | Skill |
+| [walkthrough-video.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/walkthrough-video.zip) | Skill |
+| [competitor-ad-teardown.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/competitor-ad-teardown.zip) | Skill |
+| [topic-research-agent-plugin.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/topic-research-agent-plugin.zip) | Plugin |
+| [linkedin-article-drafting-plugin.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/linkedin-article-drafting-plugin.zip) | Plugin |
+| [leadrescue-research-plugin.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/leadrescue-research-plugin.zip) | Plugin |
+| [personalised-outreach-plugin.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/personalised-outreach-plugin.zip) | Plugin |
+| [kaz-documentary-plugin.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/kaz-documentary-plugin.zip) | Plugin |
 
 ### Quick tests that need no setup
 

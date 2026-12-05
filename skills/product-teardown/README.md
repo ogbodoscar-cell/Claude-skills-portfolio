@@ -20,5 +20,5 @@ Pairs with walkthrough-video, which reuses the teardown's example and screenshot
 
 ## Install
 
-- **claude.ai or Claude Desktop:** download `product-teardown.zip` from the [latest release](https://github.com/ogbodoscar-cell/claude-skills-portfolio/releases/latest), then go to Settings, Capabilities, Skills and upload it.
+- **claude.ai or Claude Desktop:** download [`product-teardown.zip`](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/product-teardown.zip), then go to Settings, Capabilities, Skills and upload it.
 - **Claude Code:** copy this folder into `~/.claude/skills/`, or install the bundle from the marketplace as described in the [main README](../../README.md#install-and-test).

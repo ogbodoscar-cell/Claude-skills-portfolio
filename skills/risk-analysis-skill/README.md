@@ -21,5 +21,5 @@ Ask Claude: "What risks should I flag in this deal?", "help me write a DD report
 
 ## Install
 
-- **claude.ai or Claude Desktop:** download `risk-analysis-skill.zip` from the [latest release](https://github.com/ogbodoscar-cell/claude-skills-portfolio/releases/latest), then go to Settings, Capabilities, Skills and upload it.
+- **claude.ai or Claude Desktop:** download [`risk-analysis-skill.zip`](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/risk-analysis-skill.zip), then go to Settings, Capabilities, Skills and upload it.
 - **Claude Code:** copy this folder into `~/.claude/skills/`, or install the bundle from the marketplace as described in the [main README](../../README.md#install-and-test).

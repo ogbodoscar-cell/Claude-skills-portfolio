@@ -21,5 +21,5 @@ Ask Claude: "Run due diligence on this acquisition", "what documents do I need f
 
 ## Install
 
-- **claude.ai or Claude Desktop:** download `legal-due-diligence.zip` from the [latest release](https://github.com/ogbodoscar-cell/claude-skills-portfolio/releases/latest), then go to Settings, Capabilities, Skills and upload it.
+- **claude.ai or Claude Desktop:** download [`legal-due-diligence.zip`](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/legal-due-diligence.zip), then go to Settings, Capabilities, Skills and upload it.
 - **Claude Code:** copy this folder into `~/.claude/skills/`, or install the bundle from the marketplace as described in the [main README](../../README.md#install-and-test).
