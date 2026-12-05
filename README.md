@@ -206,6 +206,8 @@ Each skill also carries my name, brand and contact details where it writes in my
 |---|---|
 | [Oscar Legal Practitioners](https://github.com/ogbodoscar-cell/Oscar-Legal-Practitioners) | An n8n AI legal practice assistant: intake, matter memory, a GPT-4o legal agent and a lawyer approval loop over WhatsApp, Telegram and email. Plus a Claude-native personal CRM. |
 | [DealHQ Workflows](https://github.com/ogbodoscar-cell/DealHQ-Workflows) | n8n and Claude agents that book, remind, interview and score job candidates, and an internship attendance tracker. |
+| [DealHQ Recruit](https://github.com/ogbodoscar-cell/dealhq-recruit-app) | The React web app candidates used to book and take the AI screening interview. |
+| [AI Dropship Engine](https://github.com/ogbodoscar-cell/dropship-ai-engine) | A Node.js backend that automates product research, Claude ad scripts, video generation, social posting and order tracking for a dropshipping store. |
 
 ## About me and contact
 
