@@ -1,0 +1,6 @@
+{
+  "name": "personalised-outreach",
+  "version": "0.2.0",
+  "description": "Personalised outreach email drafting for any offer: campaign setup, brief human emails from a lead sheet, Gmail drafts with direct links, daily batches, quality checks and learning from sent emails. Drafts only, never sends.",
+  "author": { "name": "Oscar Sopuluchi Ogbodo" }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "linkedin-article-drafting",
+  "version": "1.0.0",
+  "description": "Drafts Oscar Ogbodo's LinkedIn articles from the topic research sheet: verify, draft, brand voice and humanizer passes, save to Gmail Drafts, second passes with the humanizer last. Five drafts a day. Never sends or posts.",
+  "author": { "name": "Oscar Ogbodo" }
+}

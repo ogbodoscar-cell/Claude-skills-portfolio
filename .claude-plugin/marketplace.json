@@ -1,0 +1,69 @@
+{
+  "name": "oscar-ogbodo-skills",
+  "owner": {
+    "name": "Oscar Ogbodo"
+  },
+  "metadata": {
+    "description": "Claude plugins and skills built by Oscar Ogbodo: legal due diligence and drafting, LinkedIn content pipelines, sales outreach agents, product teardowns and walkthrough videos.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "topic-research-agent",
+      "source": "./plugins/topic-research-agent",
+      "description": "Daily research on AI, law and business with Nigeria and Africa first: scores trending topics, shortlists three and writes a sourced brief.",
+      "category": "research"
+    },
+    {
+      "name": "linkedin-article-drafting",
+      "source": "./plugins/linkedin-article-drafting",
+      "description": "Turns research topics into verified, brand-voiced LinkedIn article drafts in Gmail. Five a day. Never posts.",
+      "category": "content"
+    },
+    {
+      "name": "leadrescue-research",
+      "source": "./plugins/leadrescue-research",
+      "description": "Daily B2B lead research for real estate firms: finds senior people and verified work emails and fills a Google Sheet.",
+      "category": "sales"
+    },
+    {
+      "name": "personalised-outreach",
+      "source": "./plugins/personalised-outreach",
+      "description": "Personalised outreach email drafting from a lead sheet, with quality checks and learning from the emails you actually send. Drafts only.",
+      "category": "sales"
+    },
+    {
+      "name": "kaz-documentary",
+      "source": "./plugins/kaz-documentary",
+      "description": "Narrated videos rendered in code: AI automation walkthroughs and evidence-board documentaries.",
+      "category": "video"
+    },
+    {
+      "name": "legal-practice-skills",
+      "source": "./",
+      "strict": false,
+      "description": "Legal due diligence (Nigerian law first), risk-based due diligence and house-style legal drafting.",
+      "category": "legal",
+      "skills": [
+        "./skills/legal-due-diligence",
+        "./skills/risk-analysis-skill",
+        "./skills/dealhq-legal-drafting"
+      ]
+    },
+    {
+      "name": "marketing-content-skills",
+      "source": "./",
+      "strict": false,
+      "description": "Brand voice, newsletter drafting, LinkedIn carousels, product teardowns, walkthrough video scripts and competitor ad teardowns.",
+      "category": "marketing",
+      "skills": [
+        "./skills/oscar-brand-voice",
+        "./skills/oscar-newsletter-drafting",
+        "./skills/lexamor-carousel",
+        "./skills/product-teardown",
+        "./skills/walkthrough-video",
+        "./skills/competitor-ad-teardown"
+      ]
+    }
+  ]
+}

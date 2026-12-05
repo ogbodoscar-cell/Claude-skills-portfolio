@@ -1,0 +1,8 @@
+{
+  "name": "topic-research-agent",
+  "version": "0.6.0",
+  "description": "Daily research on law, AI, technology, business, economy, institutions and AI in real estate, Nigeria and Africa first: scores trending topics, shortlists three for a LinkedIn article and writes a sourced brief for the drafting agent. Free tools only.",
+  "author": {
+    "name": "Oscar Ogbodo"
+  }
+}

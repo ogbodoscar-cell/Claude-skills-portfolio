@@ -1,0 +1,19 @@
+{
+  "name": "kaz-documentary",
+  "version": "0.2.0",
+  "description": "Make narrated videos in code: walkthroughs of AI automations and business applications from screenshots, workflow diagrams and a voiceover (added by Oscar Ogbodo), plus Kaz evidence-board documentaries (original by Kaz).",
+  "author": {
+    "name": "Kaz"
+  },
+  "keywords": [
+    "video",
+    "documentary",
+    "motion graphics",
+    "history",
+    "explainer",
+    "walkthrough",
+    "automation",
+    "product demo",
+    "workflow"
+  ]
+}

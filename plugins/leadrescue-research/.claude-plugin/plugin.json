@@ -1,0 +1,6 @@
+{
+  "name": "leadrescue-research",
+  "version": "0.1.0",
+  "description": "Daily real estate lead research for LeadRescue AI: finds senior people and work emails, fills a Google Sheet and marks rows ready for the email drafting agent.",
+  "author": { "name": "Oscar Sopuluchi Ogbodo" }
+}
