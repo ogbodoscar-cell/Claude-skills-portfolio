@@ -47,6 +47,16 @@ Each section should make sense if read alone, because AI systems quote sections.
 
 LinkedIn's AI search guidance recommends question headings. Oscar rejected that: his preference wins.
 
+## Cases and laws: always named exactly
+
+Oscar's rule of 5 December 2026. The short LinkedIn post is written from the article, so the article must hand it exact names.
+
+- Every court case is named in full, as the first party v. the second party, with the court and the year. Never "a US case", "a recent ruling" or "a court".
+- Every law, regulation or directive is named in full with its year (the Nigeria Data Protection Act 2023, not "the data law"), with the section or article number where one applies. Never "a competition law" or "the consumer law".
+- Take each name, party, court, year and section from a primary source or a reliable report that you opened. If the sources do not give the name, say in plain words what is known, put it in the Hold for Oscar, and never guess or complete it from memory.
+- Name each body the first time it appears, then use the same name.
+- Put the exact names in the article body itself (and again in the Sources list), so that anything written from the article can repeat them.
+
 ## Voice (on top of the brand voice skill)
 
 - Say the point first. Warm, plain, specific. Short sentences.

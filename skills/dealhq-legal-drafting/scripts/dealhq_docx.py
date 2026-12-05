@@ -11,9 +11,9 @@ Usage:
                              add_main_heading, BRAND_COPPER)
 
     doc = new_dealhq_document()
-    add_header_footer(doc, "[CLIENT] LIMITED CP - [DOCUMENT] DRAFT - V01[ddmmyyyy]")
+    add_header_footer(doc, "TERRA DEVELOPERS LIMITED CP - CPA AGREEMENT DRAFT - V0110062026")
     ... build cover page ...
-    add_franking(doc, logo_path="path/to/firm-logo.png")  # logo not bundled
+    add_franking(doc, logo_path="assets/dealhq-logo.png")
     add_draft_watermark(doc)   # drafts only; never for execution versions
     doc.save("out.docx")
 

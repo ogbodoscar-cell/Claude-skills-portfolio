@@ -39,6 +39,12 @@
       "category": "video"
     },
     {
+      "name": "linkedin-carousel",
+      "source": "./plugins/linkedin-carousel",
+      "description": "Turns an article into an illustrated LinkedIn carousel PDF, saves it as a Gmail draft and documents the Make.com posting workflow. Posts only when you press Send.",
+      "category": "content"
+    },
+    {
       "name": "legal-practice-skills",
       "source": "./",
       "strict": false,

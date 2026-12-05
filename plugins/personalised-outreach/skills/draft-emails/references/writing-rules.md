@@ -38,7 +38,7 @@ Specific to their business or problem, curious but honest, about 55 characters o
 Examples that were approved in style:
 
 - After the merger, who knows what the buyer wants?
-- Your form asks buyers their budget. Then what?
+- Scudo asks buyers their budget. Then what?
 
 ## Length
 

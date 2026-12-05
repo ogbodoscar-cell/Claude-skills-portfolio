@@ -1,0 +1,6 @@
+{
+  "name": "linkedin-carousel",
+  "version": "1.0.0",
+  "description": "Turns Oscar Ogbodo's articles into illustrated Lexamor Partners LinkedIn carousels, saves them as Gmail drafts, and documents the Make.com posting workflow. Posts only when Oscar presses Send.",
+  "author": { "name": "Oscar Ogbodo" }
+}

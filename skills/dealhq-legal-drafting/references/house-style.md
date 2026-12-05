@@ -35,7 +35,7 @@ Every agreement and report cover page contains, in this order, centred and doubl
 5. Second party (same pattern). Repeat for further parties.
 6. A connection line: IN CONNECTION WITH THE [transaction description].
 7. DATED THIS ______ DAY OF ____________________ 20[__]
-8. **Franking**, right-aligned on the last line of the cover page: the DealHQ logo (supplied by the firm; not included in this public repository) followed by the firm address in 9 pt and the website. Franking is mandatory on all draft documents (a requirement of legal practice in Nigeria — prepared legal documents must identify the legal practitioner who prepared them).
+8. **Franking**, right-aligned on the last line of the cover page: the DealHQ logo (`assets/dealhq-logo.png`) followed by the firm address in 9 pt and the website. Franking is mandatory on all draft documents (a requirement of legal practice in Nigeria — prepared legal documents must identify the legal practitioner who prepared them).
 
 Cover page rules:
 
@@ -45,7 +45,7 @@ Cover page rules:
 
 ## 4. Headers, footers and page numbers
 
-- Header (every page): DOCUMENT NAME – VERSION NUMBER [– DATE], capitalised, e.g. `[CLIENT] LIMITED CP – [DOCUMENT] DRAFT – V01[ddmmyyyy]`.
+- Header (every page): DOCUMENT NAME – VERSION NUMBER [– DATE], capitalised, e.g. `TERRA DEVELOPERS LIMITED CP – CPA AGREEMENT DRAFT – V0110062026`.
 - Footer: "DealHQ Partners |" on the left or centre, page number on the right. Letters instead carry the firm address and website in the footer.
 - Page numbers on every page except the cover.
 
@@ -87,12 +87,12 @@ Standard DealHQ sublist numbering sequence for contract drafting:
 These rules apply to every DealHQ document:
 
 - Write so that a reader who has never heard of the transaction understands the document on first reading. The drafting lawyer may not be available to interpret it later, and the document will be used for years.
-- Be as specific as possible when referring to any item, fact, law or document. When referring to a contract, letter or other document, state its actual name as written on it, the parties and their designations, and its date — e.g., "the Collecting and Paying Agent Agreement dated [•] between [•] Limited (as Issuer) and [•] Limited (as Collecting and Paying Agent)".
+- Be as specific as possible when referring to any item, fact, law or document. When referring to a contract, letter or other document, state its actual name as written on it, the parties and their designations, and its date — e.g., "the Collecting and Paying Agent Agreement dated 18 March 2026 between Velvot Nigeria Limited (as Issuer) and [•] Limited (as Collecting and Paying Agent)".
 - Use full names; do not use abbreviations. Define a term once in brackets and quotes, then use the defined term.
 - Do not make conclusive legal recommendations. Where a recommendation is expressly requested, state the legal and factual basis for it.
 - Avoid em dashes; use semicolons and commas to separate ideas within a sentence.
 - Statutory references are to Nigerian law as amended, e.g. the Companies and Allied Matters Act 2020, the Arbitration and Mediation Act 2023, the Investments and Securities Act. Cite the specific statute and section where relevant.
-- Currency: Naira written as ₦ or NGN with the amount in figures followed by words in brackets, e.g. ₦10,000,000.00 (Ten Million Naira).
+- Currency: Naira written as ₦ or NGN with the amount in figures followed by words in brackets, e.g. ₦25,000,000,000.00 (Twenty-Five Billion Naira).
 - Companies are identified with their RC number and place of incorporation: "a private limited liability company incorporated under the laws of the Federal Republic of Nigeria with registration number RC [•]".
 - Use placeholder bullets `[•]` for facts not yet known; never invent names, dates, figures or registration numbers.
 

@@ -51,7 +51,8 @@ These come from the firm's drafting standards document; the full detail is in `r
 
 ## Brand assets
 
-The firm's logo and signature mark are not included in this public version. Supply the logo file yourself and pass its path to `add_franking`. A signature mark goes only on final, firm-approved versions, and only when the user expressly confirms the document is authorised for signature; drafts must not carry it.
+- `assets/dealhq-logo.png` — the firm logo (copper quill, DEAL HQ / PARTNERS wordmark) for cover pages, franking and letterheads.
+- `assets/dealhq-firm-signature.png` — the firm's handwritten signature mark. Use only on final, firm-approved versions (e.g., signing a legal opinion "DealHQ Partners") and only when the user expressly confirms the document is authorised for signature; drafts must not carry it.
 
 ## Verification checklist (run before delivering any document)
 

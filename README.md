@@ -27,8 +27,8 @@ This repository holds the Claude skills and plugins I have designed and built fo
 
 | | Count | Examples |
 |---|---|---|
-| **Plugins** (multi-skill agents) | 5 | Daily topic research, LinkedIn article drafting, lead research, outreach drafting, video rendering |
-| **Skills inside the plugins** | 14 | `daily-research`, `draft-article`, `lead-research`, `learn-from-sent`, `automation-walkthrough` |
+| **Plugins** (multi-skill agents) | 6 | Daily topic research, LinkedIn article drafting, LinkedIn carousels, lead research, outreach drafting, video rendering |
+| **Skills inside the plugins** | 17 | `daily-research`, `draft-article`, `lead-research`, `learn-from-sent`, `automation-walkthrough` |
 | **Standalone skills** | 9 | Legal due diligence, risk-based DD, house-style legal drafting, brand voice, carousel builder |
 | **Working code** | 15 scripts | Video engines (OpenCV, ffmpeg), a Word house-style generator (python-docx), a carousel kit (Playwright), an article checker |
 
@@ -97,6 +97,7 @@ The video engine is data-driven: you write a storyboard JSON (title, workflow di
 | [**leadrescue-research**](plugins/leadrescue-research) | Finds senior decision makers and verified work emails at real estate firms in Nigeria, the UK and Europe, and North America, and fills the lead sheet. | `lead-research` | Google Sheets, Firecrawl, Apollo (optional) |
 | [**personalised-outreach**](plugins/personalised-outreach) | Drafts short, personal outreach emails for any offer from a lead sheet, checks them and learns from the sent versions. | `campaign-setup`, `draft-emails`, `review-drafts`, `daily-drafting-run`, `learn-from-sent`, `fix-draft-links` | Gmail, Google Sheets, Google Drive, Chrome |
 | [**kaz-documentary**](plugins/kaz-documentary) | Renders narrated videos in code: AI automation walkthroughs (my addition) and evidence-board documentaries (original by Kaz). | `automation-walkthrough`, `kaz-documentary` | Python, OpenCV, ffmpeg |
+| [**linkedin-carousel**](plugins/linkedin-carousel) | Turns an article into an illustrated Lexamor Partners carousel PDF of up to 10 slides with a caption, saves it as a Gmail draft, and documents the Make.com workflow that posts it when you press Send. | `lexamor-carousel`, `post-carousel`, `carousel-pipeline` | Gmail, Make.com, Playwright |
 
 ## Standalone skills
 
@@ -176,6 +177,7 @@ Zips of the five plugins are in the same table.
 | [leadrescue-research-plugin.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/leadrescue-research-plugin.zip) | Plugin |
 | [personalised-outreach-plugin.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/personalised-outreach-plugin.zip) | Plugin |
 | [kaz-documentary-plugin.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/kaz-documentary-plugin.zip) | Plugin |
+| [linkedin-carousel-plugin.zip](https://github.com/ogbodoscar-cell/claude-skills-portfolio/raw/main/downloads/linkedin-carousel-plugin.zip) | Plugin |
 
 ### Quick tests that need no setup
 

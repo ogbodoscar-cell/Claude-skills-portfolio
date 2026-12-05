@@ -27,3 +27,7 @@ If a page is refused or blocked, do not go around it. Find another original sour
 - NCC Internet Code of Practice 2026 (section 3.4, 48 hours): https://ncc.gov.ng/sites/default/files/2026-02/Internet-Code-of-Practice-2026.pdf
 
 Check that each is still the current text before relying on it. The CBN circular of 15 June 2026 could not be opened on 29 November 2026.
+
+## Names of cases and laws
+
+While opening primary sources, record for every case the full name, parties, court and year, and for every law its full name, year and the section or article relied on. The article uses these exact names. A case or law that appears in a source only as "a court" or "the law" must be traced to its name or reported as a Hold.

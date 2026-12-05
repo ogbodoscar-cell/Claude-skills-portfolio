@@ -309,4 +309,5 @@ ORIENT → SCOPE → RISK MAP → ISSUE DRL
 
 - `references/transaction-types.md` — Workstream selection and emphasis by deal type
   (M&A, PE, real estate, leveraged finance, IPO, JV, restructuring)
+- `references/sample-drl.md` — Full Document Request List template by workstream
 - `references/warranties-indemnities.md` — Common protective provisions by risk type
