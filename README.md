@@ -20,6 +20,7 @@ This repository holds the Claude skills and plugins I have designed and built fo
 - [How these are built](#how-these-are-built)
 - [Install and test](#install-and-test)
 - [Settings to fill in](#settings-to-fill-in)
+- [More of my work](#more-of-my-work)
 - [About me and contact](#about-me-and-contact)
 
 ## What you will find here
@@ -198,6 +199,13 @@ Private identifiers have been replaced with placeholders. To run the sheet-based
 | `<YOUR_GMAIL_ADDRESS>`, `<YOUR_BOOKING_LINK>`, `<DRIVE_LINK_...>` | personalised-outreach campaign profile | Your sender account, booking page and shared files |
 
 Each skill also carries my name, brand and contact details where it writes in my voice. Swap them for your own, or run `campaign-setup` to create a new outreach campaign.
+
+## More of my work
+
+| Project | What it is |
+|---|---|
+| [Oscar Legal Practitioners](https://github.com/ogbodoscar-cell/Oscar-Legal-Practitioners) | An n8n AI legal practice assistant: intake, matter memory, a GPT-4o legal agent and a lawyer approval loop over WhatsApp, Telegram and email. Plus a Claude-native personal CRM. |
+| [DealHQ Workflows](https://github.com/ogbodoscar-cell/DealHQ-Workflows) | n8n and Claude agents that book, remind, interview and score job candidates, and an internship attendance tracker. |
 
 ## About me and contact
 
